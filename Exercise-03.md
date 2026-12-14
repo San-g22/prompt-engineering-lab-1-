@@ -11,6 +11,7 @@ Example 1: Voltage = 10 V, Current = 2 A → Resistance = 10/2 = 5 Ω.
 Example 2: Voltage = 15 V, Current = 3 A → Resistance = 15/3 = 5 Ω.
 Example 3: Voltage = 20 V, Current = 4 A → Resistance = 20/4 = 5 Ω.
 Now, calculate the resistance if the voltage is 18 V and the current is 6 A.
+
 Response: Voltage = 18 V, Current = 6 A → Resistance = 18/6 = 3 Ω.
 
 Observation:One-shot: the AI picked up the pattern (R = V/I) from a single example.
