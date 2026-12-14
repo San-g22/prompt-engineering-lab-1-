@@ -5,9 +5,7 @@ Response (summary): A broad overview covering what electricity is, static vs cur
 
 Specific prompt: Explain how electricity is generated in power plants and distributed to homes, using simple language suitable for high school students.
 
-Response (summary):
-
-Generation: A fuel (coal, gas, water, wind, nuclear) spins a turbine. The turbine turns a generator, where a magnet rotating inside copper coils induces current (electromagnetic induction).
+Response (summary):Generation: A fuel (coal, gas, water, wind, nuclear) spins a turbine. The turbine turns a generator, where a magnet rotating inside copper coils induces current (electromagnetic induction).
 Step-up: A transformer raises the voltage to hundreds of kV so little energy is lost over long distances.
 Transmission: High-voltage lines carry power across the country.
 Step-down: Substations lower the voltage.
