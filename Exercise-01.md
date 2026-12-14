@@ -11,5 +11,6 @@ Generation: A fuel (coal, gas, water, wind, nuclear) spins a turbine. The turbin
 Step-up: A transformer raises the voltage to hundreds of kV so little energy is lost over long distances.
 Transmission: High-voltage lines carry power across the country.
 Step-down: Substations lower the voltage.
-Distribution: Local transformers bring it to about 230 V, which reaches homes through the meter. Analogy: like water pressure in pipes, high pressure for long distances and lower pressure at the tap.
+Distribution: Local transformers bring it to about 230 V, which reaches homes through the meter. Analogy: like water pressure in pipes, high pressure for long distances and lower pressure at the tap
+
 Observation: The vague prompt gave a generic, unfocused answer. The specific prompt gave a structured, step-by-step answer in the right language level, because it defined the topic scope, process and audience.
